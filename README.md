@@ -1,6 +1,6 @@
 # ShadowMapTool
 
-ShadowMapTool 1.3.5 is a native Warcraft III static-shadow generator for `.w3x` and `.w3m` maps. It implements the pipeline described in [`wc3_shadowmap_tool_analysis.md`](docs/wc3_shadowmap_tool_analysis.md): map parsing, terrain and placed-object geometry reconstruction, accelerated ray casting, SHD preview/export, and guarded map output. Version 1.3.5 fixes model visibility and material filtering that could produce portrait-background shadows or omit visible prop surfaces. It also corrects diffuse texture selection in modern MDX models. The per-map exclusion list remains available for troublesome doodads and destructibles. Exclusions start empty, and Object Editor False settings remain effective. Selectable 1x, 2x, and 4x edge supersampling, smoother terrain reconstruction, natural sun-softened contours, and original version-1 triangulation remain independently selectable.
+ShadowMapTool 1.3.6 is a native Warcraft III static-shadow generator for `.w3x` and `.w3m` maps. It implements the pipeline described in [`wc3_shadowmap_tool_analysis.md`](docs/wc3_shadowmap_tool_analysis.md): map parsing, terrain and placed-object geometry reconstruction, accelerated ray casting, SHD preview/export, and guarded map output. The 1.3.5 release fixed model visibility and material filtering that could produce portrait-background shadows or omit visible prop surfaces. That release also corrected diffuse texture selection in modern MDX models. The per-map exclusion list remains available for troublesome doodads and destructibles. Exclusions start empty, and Object Editor False settings remain effective. Selectable 1x, 2x, and 4x edge supersampling, smoother terrain reconstruction, natural sun-softened contours, and original version-1 triangulation remain independently selectable.
 
 See [`CHANGELOG.md`](CHANGELOG.md) for the version history and current compatibility limitations.
 
@@ -19,6 +19,10 @@ The implementation includes:
 - safe map copies by default and explicit backed-up in-place replacement;
 - a high-DPI Windows GUI with Help, Logs, and expandable About panels, plus a scriptable CLI;
 - deterministic pattern tools retained for format diagnostics.
+
+## License
+
+ShadowMapTool's original source code and documentation are licensed under the [MIT License](LICENSE). You may use, modify, and redistribute them, including commercially, provided you keep the copyright and license notice. Bundled StormLib and CascLib have their own notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This license does not grant rights to Warcraft III assets or map content owned by others.
 
 ## Build
 
@@ -47,7 +51,7 @@ Create the curated public Windows package after a successful build and test run:
 .\scripts\build-release.ps1
 ```
 
-This writes `dist/ShadowMapTool-1.3.5-win64.zip` and `dist/SHA256SUMS.txt`. The package contains only the GUI, CLI, runtime CascLib DLL, README, changelog, third-party notices, and doodad-shadow diagnostic guide. Do not publish the whole `build/Release` directory: it also contains the test executable, static development library, and generated session logs.
+This writes `dist/ShadowMapTool-1.3.6-win64.zip` and `dist/SHA256SUMS.txt`. The package contains only the GUI, CLI, runtime CascLib DLL, README, changelog, project license, third-party notices, and doodad-shadow diagnostic guide. Do not publish the whole `build/Release` directory: it also contains the test executable, static development library, and generated session logs.
 
 ## Branches and releases
 
@@ -55,7 +59,7 @@ This writes `dist/ShadowMapTool-1.3.5-win64.zip` and `dist/SHA256SUMS.txt`. The 
 - `main` contains stable public versions.
 - tags named `v*` build, test, and publish a GitHub release automatically.
 
-Normal changes should be committed to `dev`, validated there, and merged into `main`. A release tag such as `v1.3.5` belongs on the corresponding stable `main` commit.
+Normal changes should be committed to `dev`, validated there, and merged into `main`. A release tag such as `v1.3.6` belongs on the corresponding stable `main` commit.
 
 The Visual Studio 2019 CMake distribution uses the C++20 compatibility mode; newer CMake/toolchains select C++23. The implementation currently needs no post-C++20 language feature.
 

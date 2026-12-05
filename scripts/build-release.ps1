@@ -60,6 +60,7 @@ $files = @(
     (Join-Path $binaryDir "CascLib.dll"),
     (Join-Path $projectRoot "README.md"),
     (Join-Path $projectRoot "CHANGELOG.md"),
+    (Join-Path $projectRoot "LICENSE"),
     (Join-Path $projectRoot "THIRD_PARTY_NOTICES.md")
 )
 foreach ($file in ($files + @($diagnosticGuide))) {

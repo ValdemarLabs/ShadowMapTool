@@ -2,6 +2,11 @@
 
 This changelog records notable ShadowMapTool releases and development changes.
 
+## [1.3.6] - 5.12.2026
+
+- Licensed original ShadowMapTool source code and documentation under MIT, with separate notices for bundled dependencies.
+- Included the project license in CMake installations and Windows release packages. Updated version labels; shadow generation behavior is unchanged from 1.3.5.
+
 ## [1.3.5] - 22.11.2026
 
 - Fixed ignored geoset/material alpha animations: static shadows now sample visibility at the start of Stand, excluding geometry visible only in Portrait and retaining surfaces animated visible in Stand. Thanks to HerrDave for reporting invisible portrait-background shadows and missing prop shadows.

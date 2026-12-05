@@ -1,5 +1,7 @@
 # Third-party notices
 
+These notices apply to the named dependencies. ShadowMapTool's original code and documentation are licensed separately in [LICENSE](LICENSE).
+
 ## StormLib
 
 ShadowMapTool links with [StormLib](https://github.com/ladislav-zezula/StormLib), pinned to commit `6bb1882bd00ddbc3729cac5dac0fda81a61e5514` (release `v9.40`).

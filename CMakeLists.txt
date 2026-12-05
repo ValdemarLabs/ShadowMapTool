@@ -6,7 +6,7 @@ if(CMAKE_VERSION VERSION_GREATER_EQUAL 4.0)
     set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 endif()
 
-project(ShadowMapTool VERSION 1.3.5 LANGUAGES C CXX)
+project(ShadowMapTool VERSION 1.3.6 LANGUAGES C CXX)
 
 include(FetchContent)
 include(CTest)
@@ -147,7 +147,7 @@ if(TARGET casc)
     install(FILES $<TARGET_FILE:casc> DESTINATION .)
 endif()
 
-install(FILES README.md CHANGELOG.md THIRD_PARTY_NOTICES.md DESTINATION .)
+install(FILES README.md CHANGELOG.md LICENSE THIRD_PARTY_NOTICES.md DESTINATION .)
 
 if(BUILD_TESTING)
     add_executable(w3shadow_tests tests/TestMain.cpp)
